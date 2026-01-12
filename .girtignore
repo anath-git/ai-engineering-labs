@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Project data
+project-1-rag-api/data/*
+!project-1-rag-api/data/.gitkeep
+*.faiss
+*.db
+
+# IDE
+.vscode/
+.idea/
+
